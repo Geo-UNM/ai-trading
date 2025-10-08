@@ -1,0 +1,10 @@
+{
+  "symbol": "XAUUSD",
+  "timeframe": "M5",
+  "lot": 0.01,
+  "stop_loss_pips": 200,
+  "take_profit_pips": 400,
+  "risk_percent": 1.5,
+  "model_path": "ai_model/model_rl.h5",
+  "data_limit": 5000
+}
